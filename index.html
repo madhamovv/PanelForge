@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>PanelForge · Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong><b>◩</b> PanelForge</strong
+    ><select id="boards" aria-label="Dashboard"></select
+    ><button id="add">＋ New</button><span class="space"></span
+    ><small id="status">● Demo</small><button id="connect">Connect</button
+    ><button class="green" id="mode">▷ Run</button>
+  </header>
+  <main>
+    <aside>
+      <h3>Widgets</h3>
+      <div id="palette"></div>
+      <h3>Project</h3>
+      <button id="rename">Rename dashboard</button
+      ><button id="exportBtn">↓ Export JSON</button
+      ><button id="importBtn">↑ Import JSON</button
+      ><input hidden type="file" id="file" accept=".json" /><button id="code">
+        &lt;/&gt; Custom view
+      </button>
+    </aside>
+    <section>
+      <nav>
+        <div>
+          <small id="context">EDITOR</small>
+          <h1 id="nameplate"></h1>
+        </div>
+        <span class="space"></span><button id="undo">↶ Undo</button
+        ><button id="edit">Properties</button>
+      </nav>
+      <div id="grid"></div>
+      <p id="hint"></p>
+    </section>
+  </main>
+  <dialog id="dlg">
+    <form id="form">
+      <button type="button" class="close" onclick="dlg.close()">×</button>
+      <h2 id="heading"></h2>
+      <div id="fields"></div>
+      <footer id="actions"></footer>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</html>
